@@ -4,6 +4,10 @@ A glassmorphism-powered, interactive romantic birthday wish web application insp
 
 ---
 
+## Where to start
+
+Replace the sample photos and videos first. Preview the timeline on a narrow screen and verify that private media is safe to publish before deploying.
+
 ## 📸 Interactive Web Experience Screenshot
 
 <p align="center">
